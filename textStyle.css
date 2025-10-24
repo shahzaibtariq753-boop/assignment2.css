@@ -1,0 +1,38 @@
+body{
+    background-color: lightgreen;
+}
+
+h1 {
+    text-align: center;
+    color: #3b5998; 
+    font-family: Arial, sans-serif;
+    
+}
+
+
+p::first-letter {
+    font-size: 200%;
+    color: red;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: xx-large;
+    letter-spacing: 10px;
+}
+
+
+p::first-line {
+    color: blue;
+    font-style: italic;
+}
+
+
+.second::first-letter {
+    font-size: 220%;
+    color: rgb(0, 128, 0); 
+    font-family: 'Courier New', monospace;
+}
+
+.second::first-line {
+    color: rgb(255, 140, 0); 
+    font-style: oblique;
+}
